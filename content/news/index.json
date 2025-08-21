@@ -1,0 +1,23 @@
+[
+  {
+    "title": "JIM Solar Completes Major Commercial Installation",
+    "date": "2023-03-15T10:00:00.000Z",
+    "excerpt": "We successfully installed a 100-panel solar array for Johnson Manufacturing, reducing their energy costs by 62% annually.",
+    "slug": "first-article",
+    "thumbnail": null
+  },
+  {
+    "title": "New Fragrance Line Launch: JIM Scents Essence Collection",
+    "date": "2023-02-28T14:30:00.000Z",
+    "excerpt": "Discover our new premium fragrance line featuring exotic scents from sustainable sources around the world.",
+    "slug": "second-article", 
+    "thumbnail": null
+  },
+  {
+    "title": "JIM Farms Adopts New Sustainable Practices",
+    "date": "2023-01-10T09:15:00.000Z",
+    "excerpt": "We're proud to announce our transition to fully organic farming methods across all our agricultural operations.",
+    "slug": "third-article",
+    "thumbnail": null
+  }
+]
